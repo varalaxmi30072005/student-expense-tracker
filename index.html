@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Expense Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Student Expense Tracker</h1>
+
+  <div class="form">
+    <input type="number" id="amount" placeholder="Amount">
+
+    <select id="category">
+      <option>Food</option>
+      <option>Travel</option>
+      <option>Study</option>
+      <option>Personal</option>
+      <option>Others</option>
+    </select>
+
+    <input type="date" id="date">
+    <input type="text" id="note" placeholder="Note">
+
+    <button onclick="addExpense()">Add Expense</button>
+  </div>
+
+  <ul id="expenseList"></ul>
+
+  <p id="total"></p>
+
+  <script src="script.js"></script>
+</body>
+</html>
